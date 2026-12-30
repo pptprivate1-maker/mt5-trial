@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TradePulse</string>
+    <string name="tagline">Free MT5 Trading Terminal</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_charts">Charts</string>
+    <string name="nav_trade">Trade</string>
+    <string name="nav_positions">Positions</string>
+    <string name="nav_setup">Setup</string>
+    <string name="demo_mode_badge">DEMO SANDBOX</string>
+    <string name="live_backend_badge">LIVE BACKEND</string>
+    <string name="connect_title">Connect MT5 Account</string>
+    <string name="connect_subtitle">Link via your MetaApi backend or explore immediately in Free Demo Mode.</string>
+    <string name="security_note">Your MT5 trading password is sent only to your backend and cleared immediately from device memory. Never stored or logged.</string>
+    <string name="error_e_auth">E_AUTH: Login ID, trading password, or server name is incorrect.</string>
+    <string name="error_e_srv_not_found">E_SRV_NOT_FOUND: Server not found. Upload servers.dat in MetaApi provisioning profile or check the exact firm server name.</string>
+    <string name="error_drawdown_blocked">Order blocked: Equity is near your prop-firm max drawdown floor.</string>
+</resources>

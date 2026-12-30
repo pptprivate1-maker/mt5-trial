@@ -1,0 +1,6 @@
+{
+  "name": "TradePulse",
+  "description": "Free MT5 trading companion powered by your MetaApi backend or local demo sandbox, featuring live P/L tracking, prop-firm drawdown guards, order execution, and custom interactive charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

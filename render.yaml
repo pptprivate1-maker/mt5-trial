@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tradepulse-mt5-bridge
+    runtime: node
+    plan: free
+    rootDir: mt5-backend
+    buildCommand: npm install --omit=optional
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BACKEND_ACCESS_TOKEN
+        generateValue: true
